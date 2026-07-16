@@ -21,10 +21,3 @@ bench get-app https://github.com/sarveksha/sarveksha_vendor.git
 bench --site development.localhost install-app sarveksha_vendor
 bench migrate
 ```
-
-## License
-
-MIT License
-=======
-# sarveksha-_vendor_erp
->>>>>>> 7345c593fa4fb6aba0f23b872c92ec14ecde0b9d
